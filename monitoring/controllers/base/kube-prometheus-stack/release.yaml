@@ -47,11 +47,11 @@ spec:
         ## Must be provided if Ingress is enable.
         ##
         hosts:
-        - grs.buildwithwanji.dev
+          - grs.buildwithwanji.dev
       
         ## TLS configuration for grafana Ingress
         ## Secret must be manually created in the namespace
-        tls: []
-        # - secretName: grafana-general-tls
-        #   hosts:
-        #   - grafana.example.com
+        tls: 
+          - secretName: grafana-tls-secret
+            hosts:
+              - grs.buildwithwanji.dev
