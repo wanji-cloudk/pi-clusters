@@ -14,7 +14,7 @@ spec:
             - name: renovate
               image: renovate/renovate:latest
               args:
-                - wanji-cloudk/pi-cluster
+                - wanji-cloudk/pi-clusters
 
               envFrom:
                 - secretRef:
