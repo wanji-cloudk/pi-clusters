@@ -1,7 +1,5 @@
 ## pi-clusters (Kubernetes Homelab GitOps)
 
-# 🚀 pi-cluster (Kubernetes Homelab GitOps)
-
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-K3s-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![FluxCD](https://img.shields.io/badge/GitOps-FluxCD-5468FF?style=for-the-badge&logo=flux&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Hardware-Raspberry_Pi_5-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
