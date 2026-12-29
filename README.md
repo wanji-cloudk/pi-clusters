@@ -22,7 +22,7 @@ Declarative GitOps repository for managing a self-hosted Kubernetes (K3s) homela
 
 ## Repository Structure
 bash
-
+```
 .
 ├── apps/
 │   ├── base/
@@ -50,6 +50,7 @@ bash
 │       └── staging/kube-prometheus-stack/ # Staging monitoring overlay
 ├── renovate.json               # Renovate bot configuration
 └── .gitignore
+```
 
 ## Deployed Workloads
 Category	      Component	                    Description
