@@ -21,6 +21,7 @@ Declarative GitOps repository for managing a self-hosted Kubernetes (K3s) homela
 ---
 
 ## Repository Structure
+bash
 
 .
 ├── apps/
@@ -56,6 +57,8 @@ Apps	           Audiobookshelf	         Self-hosted audiobook and podcast server
 Apps	           Linkding	               Self-hosted bookmark manager exposed via Ingress & Cloudflare Tunnel.
 Infrastructure	 Renovate	               Automated Kubernetes manifest & image dependency updates via CronJob.
 Monitoring	     kube-prometheus-stack	 Cluster metrics and dashboards (Prometheus + Grafana) secured with TLS.
+
+
 
 ## GitOps & Secret Management
 Reconciliation: FluxCD monitors clusters/staging and automatically applies changes to apps/, infrastructure/, and monitoring/.
