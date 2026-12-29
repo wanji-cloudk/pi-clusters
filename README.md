@@ -21,8 +21,7 @@ Declarative GitOps repository for managing a self-hosted Kubernetes (K3s) homela
 ---
 
 ## Repository Structure
-bash
-```
+
 .
 ├── apps/
 │   ├── base/
@@ -50,7 +49,6 @@ bash
 │       └── staging/kube-prometheus-stack/ # Staging monitoring overlay
 ├── renovate.json               # Renovate bot configuration
 └── .gitignore
-```
 
 ## Deployed Workloads
 Category	      Component	                    Description
@@ -68,7 +66,7 @@ Local Files: Unencrypted certificates/keys (tls.key, tls.crt) and local environm
 
 ## Useful Commands:
 Bash
-```
+
 # Check Flux reconciliation status
 flux get all -A
 
@@ -80,5 +78,5 @@ kubectl get pods -A
 
 # Encrypt a secret with SOPS before committing
 sops --encrypt --in-place path/to/secret.yaml
-```
+
 
