@@ -1,11 +1,14 @@
 ## pi-clusters (Kubernetes Homelab GitOps)
 
-Declarative GitOps repository for managing a self-hosted Kubernetes (K3s) homelab cluster on a **Raspberry Pi 5** using **FluxCD**, **Kustomize**, **SOPS/age**, **Cloudflare Tunnels**, and **Renovate**.
-Markdown
-# pi-cluster (Kubernetes Homelab GitOps)
+# 🚀 pi-cluster (Kubernetes Homelab GitOps)
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-K3s-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![FluxCD](https://img.shields.io/badge/GitOps-FluxCD-5468FF?style=for-the-badge&logo=flux&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Hardware-Raspberry_Pi_5-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Networking-Cloudflare_Tunnels-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Monitoring-Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
 Declarative GitOps repository for managing a self-hosted Kubernetes (K3s) homelab cluster on a **Raspberry Pi 5** using **FluxCD**, **Kustomize**, **SOPS/age**, **Cloudflare Tunnels**, and **Renovate**.
-
 ---
 
 ## Architecture & Tech Stack
